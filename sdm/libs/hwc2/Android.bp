@@ -1,5 +1,6 @@
 cc_library_shared {
     name: "hwcomposer.qcom",
+    defaults: ["qti_hwc_display_types_defaults"],
     vendor: true,
     relative_install_path: "hw",
 
